@@ -1,0 +1,28 @@
+<ModifierDefs>
+  <List>
+    <Modifier Name="Modifier_YinYangShuangYu76" Type="Normal">
+      <DisplayName>复活 NPC</DisplayName>
+      <Desc>选择地图上的 NPC 以恢复肉身并复活</Desc>
+      <MaxStack>1</MaxStack>
+      <Duration>1</Duration>
+      <Display>0</Display>
+      <LuaClassName>modifier_yinyangshuangyu</LuaClassName>
+    </Modifier>
+    <Modifier Name="Dan_BaiYanLang76" Type="Normal">
+      <DisplayName>夺取 NPC 秘宝</DisplayName>
+      <Desc>选择地图上的秘宝，使其绑定到目标 NPC</Desc>
+      <MaxStack>1</MaxStack>
+      <Duration>1</Duration>
+      <Display>0</Display>
+      <LuaClassName>modifier_baiyanlang</LuaClassName>
+    </Modifier>
+    <Modifier Name="Dan_ZhongLi76" Type="Normal">
+      <DisplayName>推迟天劫</DisplayName>
+      <Desc>将神修系的天劫延后 100 天</Desc>
+      <MaxStack>1</MaxStack>
+      <Duration>1</Duration>
+      <Display>0</Display>
+      <LuaClassName>modifier_zhongli</LuaClassName>
+    </Modifier>
+  </List>
+</ModifierDefs>

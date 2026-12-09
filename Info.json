@@ -1,0 +1,15 @@
+{
+  "Dependencies": null,
+  "Name": "Xaou_ModCenter_Standalone",
+  "DisplayName": "ACS_Mod",
+  "GameVersion": 1.268,
+  "Version": 1.6,
+  "Desc": "Xaou 模组工具中心 ",
+  "Author": "xaou",
+  "UIPackage": "UI/XaoCtr",
+  "ID": "3768432526",
+  "Tags": ["NPC", "Function", "Usability", "Mobile"],
+  "IncreasedDesc": "",
+  "IsInsideCreat": true,
+  "Previews": []
+}

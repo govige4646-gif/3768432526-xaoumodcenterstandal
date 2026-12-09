@@ -1,0 +1,5 @@
+<MainList><List>
+	<Data Kind="Builds" Type="Xaou 模组建筑" Label="特殊建筑" Unlock="0"  CMDType="Build" Name="SoulColor_KongTiao"/>
+	<Data Kind="Builds" Type="Xaou 模组建筑" Label="平整土地" Unlock="0"  CMDType="Build" Name="SoulColor_TuDi"/>
+	
+</List></MainList>

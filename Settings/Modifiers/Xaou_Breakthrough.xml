@@ -1,0 +1,12 @@
+<ModifierDefs>
+  <List>
+    <Modifier Name="Dan_BrokenNeck76" Type="Normal">
+      <DisplayName>立即突破</DisplayName>
+      <Desc>帮助 NPC 突破游戏系统支持的瓶颈</Desc>
+      <MaxStack>1</MaxStack>
+      <Duration>1</Duration>
+      <Display>0</Display>
+      <LuaClassName>modifier_brokenneck</LuaClassName>
+    </Modifier>
+  </List>
+</ModifierDefs>
